@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(198, 183, 198);
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background-color: #e88cca;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1{
+    color: rgb(199, 24, 12);
+    font-size: 25px;
+    margin-left: 20px;
+}
+nav a{
+    color: rgb(12, 10, 143);
+    margin-right: 10px;
+
+}
+#home{
+    background-color: #f9d6f9;
+    text-align: center;
+    padding: 100px 20px;
+}
+#home h2{
+    color: #a8325c;
+    font-size: 36px;
+    margin-bottom: 15px;
+
+}
+#home p{
+    color: #a8325c;
+    font-size: 20px ;
+    margin-bottom: 25px;
+}
+
+button{
+    background-color: blueviolet;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: #a8325c;
+
+}
+
+#cakes {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#cakes h2 {
+    color: #a8325c;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cake-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cake {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.cake img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cake h3 {
+    color: #a8325c;
+    margin: 15px 0;
+}
+
+.cake p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+#contact {
+    background-color: #f5d8e2e1;
+    text-align: center;
+    padding: 40px;
+}
+
+#contact h2 {
+    color: #e75480;
+    font-size: 30px;
+}
+
+#contact p {
+    font-size: 18px;
+    margin: 10px;
+}
+
+footer{
+    text-align: center;
+    color: blue;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#about {
+    background-color: #fff0f5;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#about h2 {
+    color: #e75480;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#about p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 10px auto;
+    max-width: 750px;
+}
+
+#about button {
+    background-color: #e75480;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#about button:hover {
+    background-color: #c93b68;
+}
